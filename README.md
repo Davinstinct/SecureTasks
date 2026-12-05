@@ -594,15 +594,13 @@ independent security audit, load test, or formal compliance assessment.
 
 ## Project Structure
 
-``` text
 SecureTasks/
-â”œâ”€â”€ lambda/
-â”‚   â””â”€â”€ lambda_function.py
-â”œâ”€â”€ app.py
-â”œâ”€â”€ .env.example
-â”œâ”€â”€ .gitignore
-â””â”€â”€ README.md
-```
+|-- lambda/
+|   `-- lambda_function.py
+|-- app.py
+|-- .env.example
+|-- .gitignore
+`-- README.md
 
   -----------------------------------------------------------------------
   File                                Description
