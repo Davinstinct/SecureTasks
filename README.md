@@ -594,6 +594,7 @@ independent security audit, load test, or formal compliance assessment.
 
 ## Project Structure
 
+``` powershell
 SecureTasks/
 |-- lambda/
 |   `-- lambda_function.py
@@ -601,6 +602,7 @@ SecureTasks/
 |-- .env.example
 |-- .gitignore
 `-- README.md
+```
 
   -----------------------------------------------------------------------
   File                                Description
