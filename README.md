@@ -255,7 +255,6 @@ normal task operations.
 -   S3 Block Public Access is enabled on the CloudTrail log bucket.
 -   The CloudTrail bucket uses default server-side encryption with
     Amazon S3 managed keys (SSE-S3).
--   S3 Bucket Versioning is enabled for CloudTrail log objects.
 
 ### Input Validation and Error Handling
 
@@ -512,7 +511,6 @@ Configuration includes:
 -   Log file validation enabled.
 -   S3 Block Public Access enabled.
 -   SSE-S3 default encryption.
--   S3 Bucket Versioning enabled.
 
 CloudTrail data events and Insights were not enabled. CloudTrail records
 configured AWS management activity; it does not record every
@@ -564,16 +562,7 @@ Pagination was tested with a page size of one, including retrieval of
 subsequent pages. Additional testing confirmed that a modified token
 signature was rejected with HTTP 400.
 
-A separate test retrieved five tasks with a page size of two:
-
-  Page          Tasks returned
-  ----------- ----------------
-  Page 1                     2
-  Page 2                     2
-  Page 3                     1
-  **Total**              **5**
-
-The final page returned no continuation token.
+Pagination was tested with a page size of one. The first page returned a task and a continuation token. The next page successfully returned the subsequent task without duplicating the first page's result. This verified continuation-token handling and pagination behavior.
 
 ### Input Validation Testing
 
